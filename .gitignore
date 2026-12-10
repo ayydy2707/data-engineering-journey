@@ -5,3 +5,9 @@
 data/
 logs/
 backups/
+
+# Môi trường ảo Python & file tạm
+.venv/
+__pycache__/
+*.py[cod]
+output/
