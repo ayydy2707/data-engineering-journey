@@ -14,3 +14,8 @@ output/
 
 # Biến môi trường nhạy cảm
 .env
+
+# Dữ liệu và nhật ký chạy pipeline Tuần 8
+week08-mini-etl-pipeline/data/
+week08-mini-etl-pipeline/logs/
+.pytest_cache/
