@@ -1,0 +1,7 @@
+# Dữ liệu thô, nhật ký và tệp sao lưu
+*.csv
+*.log
+*.tar.gz
+data/
+logs/
+backups/
